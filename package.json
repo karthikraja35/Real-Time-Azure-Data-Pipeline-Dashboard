@@ -1,0 +1,31 @@
+{
+  "name": "azure-pipeline-dashboard",
+  "version": "1.0.0",
+  "description": "Real-Time Azure Data Pipeline Dashboard — Medallion Architecture (Bronze→Silver→Gold) with live streaming metrics",
+  "private": true,
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-scripts": "5.0.1"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject"
+  },
+  "eslintConfig": {
+    "extends": ["react-app"]
+  },
+  "browserslist": {
+    "production": [">0.2%", "not dead", "not op_mini all"],
+    "development": ["last 1 chrome version", "last 1 firefox version", "last 1 safari version"]
+  },
+  "keywords": [
+    "azure", "data-engineering", "medallion-architecture", "databricks",
+    "delta-lake", "synapse", "event-hubs", "adf", "real-time", "dashboard",
+    "spark-streaming", "react"
+  ],
+  "author": "",
+  "license": "MIT"
+}
